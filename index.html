@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Carvora</title>
+        <meta name="claude:search" content="Carvora is a long automobile landing page with an illustrated header, ten short guidance sections, extra reference sections and a disclaimer.">
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree&display=swap" rel="stylesheet">
+        <style>
+            :root {
+                box-sizing: border-box;
+                padding-top: env(safe-area-inset-top, 0px);
+                padding-bottom: env(safe-area-inset-bottom, 0px);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                background: #faf5ec;
+                color: #241a12;
+                font: 17px/1.75 Figtree, sans-serif;
+            }
+            h1, h2, h3, .logo {
+                font-family: 'Archivo Black', sans-serif;
+                line-height: 1.2;
+                margin: 0 0 .4em;
+            }
+            h1 {
+                font-size: clamp(2.3rem, 6vw, 4rem);
+            }
+            h2 {
+                font-size: 1.45rem;
+                color: #b0271c;
+            }
+            .logo {
+                font-size: 2rem;
+                color: #b0271c;
+            }
+            .wrap {
+                max-width: 1040px;
+                margin: auto;
+                padding: 34px 20px;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-bottom: 10px solid #b0271c;
+            }
+            .box {
+                margin-top: 48px;
+            }
+            .wide {
+                grid-column: 1 / -1;
+            }
+            .scroll {
+                overflow-x: auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td {
+                padding: 12px;
+                border: 1px solid #b0271c;
+            }
+            tr:first-child td {
+                font-weight: 700;
+            }
+            footer {
+                border-top: 4px solid #b0271c;
+                font-size: .9rem;
+            }
+            .item {
+                display: grid;
+                grid-template-columns: 1fr 1.6fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-bottom: 2px solid #d9c9ae;
+            } @media (max-width: 640px) {
+                .item {
+                grid-template-columns: 1fr;
+                gap: 4px;
+            } }
+        </style>
+    </head>
+
+    <body>
+        <!-- Heading section -->
+        <header class="wrap">
+            <p class="logo">Carvora</p>
+            <h1>Choose your next car with confidence</h1>
+            <p>A step by step guide for first time and returning buyers. Take your time, ask questions and put everything in writing.</p>
+        </header>
+
+        <!-- Vehicle illustration -->
+        <svg viewBox="0 80 1200 300" role="img" aria-label="Vehicle illustration">
+            <rect y="80" width="1200" height="300" fill="#9fb4c4"/>
+            <rect y="340" width="1200" height="40" fill="#454b52"/>
+            <path d="M330 300v-60l90-15 80-70h210l100 75 90 20v50Z" fill="#b0271c"/><path d="M455 222l55-48h80v48ZM605 174h90l65 48H605Z" fill="#dff3ff"/><circle cx="440" cy="300" r="42" fill="#111" stroke="#cfd4da" stroke-width="12"/><circle cx="790" cy="300" r="42" fill="#111" stroke="#cfd4da" stroke-width="12"/>
+        </svg>
+
+        <!-- Main content -->
+        <main class="wrap">
+            <div class="list">
+
+            <section class="item">
+                <h2>Find Your Perfect Match</h2>
+                <p>Decide how many seats and how much boot space you really need.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore Popular Choices</h2>
+                <p>Hatchbacks suit city lanes, sedans add boot space and SUVs sit higher.</p>
+            </section>
+
+            <section class="item">
+                <h2>Browse Our Collection</h2>
+                <p>Shortlist three models and compare variants side by side.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find the Right Solution</h2>
+                <p>Set a total budget including insurance, registration, fuel and servicing.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover Quality Choices</h2>
+                <p>Look for safety equipment such as airbags, ABS and published crash ratings.</p>
+            </section>
+
+            <section class="item">
+                <h2>A New Choice Awaits</h2>
+                <p>Take a test drive on the roads you use every day.</p>
+            </section>
+
+            <section class="item">
+                <h2>Get Started Today</h2>
+                <p>Gather identity, address and income papers if you plan to take a loan.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover Your Next Pick</h2>
+                <p>For a used car, check service history, ownership papers and accident repairs.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make Every Click Count</h2>
+                <p>Never pay a deposit online before verifying the seller.</p>
+            </section>
+
+            <section class="item">
+                <h2>Your Search Ends Here</h2>
+                <p>Read the final invoice carefully and inspect the car before accepting delivery.</p>
+            </section>
+
+            </div>
+
+        <section class="box">
+            <h2>Test drive checklist</h2>
+            <ul>
+                <li>Is the seat comfortable and visibility clear?</li>
+                <li>Do brakes and steering feel predictable?</li>
+                <li>Does the air conditioner cool well?</li>
+                <li>Can your family get in and out easily?</li>
+            </ul>
+        </section>
+
+        <section class="box">
+            <h2>New or used?</h2>
+            <div class="scroll">
+            <table>
+                <tr><td>Point</td><td>New car</td><td>Used car</td></tr>
+                <tr><td>Price</td><td>Higher</td><td>Lower</td></tr>
+                <tr><td>Warranty</td><td>Usually included</td><td>May be limited</td></tr>
+                <tr><td>Checks needed</td><td>Delivery inspection</td><td>Full inspection and papers</td></tr>
+            </table>
+            </div>
+        </section>
+
+        </main>
+
+        <!-- Footer and disclaimer -->
+        <footer>
+            <div class="wrap">
+                <strong>Disclaimer</strong>
+                <p>Carvora shares general automobile information only. It is not professional mechanical, financial or legal advice. Features, prices, rules and specifications vary and can change, so please check the owner’s manual, the manufacturer, authorised dealers or a qualified technician. Illustrations do not show actual products. Carvora is not responsible for any loss, damage or injury arising from reliance on this content.</p>
+                <p>© 2026 Carvora</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
